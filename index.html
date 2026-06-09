@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="robots" content="index, follow">
+    <title>AIClothSwap Showcase</title>
+    <meta name="description" content="A public showcase page for AIClothSwap, an AI clothes swap and virtual try-on tool.">
+    <link rel="canonical" href="https://seantins9.github.io/aiclothswap-showcase/">
+    <style>
+      :root {
+        color-scheme: light;
+        --ink: #17181c;
+        --muted: #61636b;
+        --line: #d9dce2;
+        --paper: #ffffff;
+        --wash: #f6f6f4;
+        --accent: #9b2c55;
+        --accent-strong: #7f2145;
+      }
+
+      * {
+        box-sizing: border-box;
+      }
+
+      body {
+        margin: 0;
+        min-height: 100vh;
+        font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+        color: var(--ink);
+        background: var(--wash);
+      }
+
+      main {
+        width: min(960px, calc(100% - 32px));
+        margin: 0 auto;
+        padding: 48px 0;
+      }
+
+      .shell {
+        display: grid;
+        grid-template-columns: minmax(0, 1fr) minmax(280px, 420px);
+        gap: 32px;
+        align-items: center;
+        padding: 32px;
+        border: 1px solid var(--line);
+        border-radius: 8px;
+        background: var(--paper);
+      }
+
+      .brand {
+        margin-bottom: 28px;
+        font-weight: 700;
+      }
+
+      h1 {
+        margin: 0 0 16px;
+        font-size: clamp(2rem, 7vw, 4.5rem);
+        line-height: 0.95;
+        letter-spacing: 0;
+      }
+
+      p {
+        max-width: 620px;
+        margin: 0 0 24px;
+        color: var(--muted);
+        font-size: 1.05rem;
+        line-height: 1.7;
+      }
+
+      a.product-link {
+        display: inline-flex;
+        align-items: center;
+        min-height: 44px;
+        padding: 0 18px;
+        border: 1px solid var(--accent);
+        border-radius: 6px;
+        color: #ffffff;
+        background: var(--accent);
+        font-weight: 700;
+        text-decoration: none;
+      }
+
+      a.product-link:hover {
+        background: var(--accent-strong);
+      }
+
+      .preview {
+        width: 100%;
+        aspect-ratio: 16 / 10;
+        object-fit: cover;
+        border-radius: 8px;
+        border: 1px solid var(--line);
+      }
+
+      @media (max-width: 760px) {
+        main {
+          padding: 24px 0;
+        }
+
+        .shell {
+          grid-template-columns: 1fr;
+          padding: 20px;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <section class="shell" aria-label="AIClothSwap product showcase">
+        <div>
+          <div class="brand">AIClothSwap</div>
+          <h1>AI outfit previews without reshoots</h1>
+          <p>AIClothSwap helps creators, sellers, stylists, and fashion teams preview outfit changes from a person photo and garment references.</p>
+          <a class="product-link" href="https://aiclothswap.com/">AI clothes swap</a>
+        </div>
+        <img class="preview" src="https://aiclothswap.com/preview.jpg" alt="AIClothSwap product preview">
+      </section>
+    </main>
+  </body>
+</html>
