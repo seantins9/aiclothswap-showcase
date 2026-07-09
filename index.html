@@ -4,19 +4,19 @@
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="robots" content="index, follow">
-    <title>AIClothSwap Showcase</title>
-    <meta name="description" content="A public showcase page for AIClothSwap, an AI clothes swap and virtual try-on tool.">
+    <title>AI Clothes Swap Prompt Cookbook</title>
+    <meta name="description" content="Copy-ready AI clothes swap prompts, synthetic before-and-after examples, failure fixes, and a benchmark rubric for virtual try-on workflows.">
     <link rel="canonical" href="https://seantins9.github.io/aiclothswap-showcase/">
     <style>
       :root {
         color-scheme: light;
         --ink: #17181c;
-        --muted: #61636b;
-        --line: #d9dce2;
+        --muted: #62646d;
+        --line: #dfe3ea;
         --paper: #ffffff;
-        --wash: #f6f6f4;
+        --wash: #f7f7f3;
         --accent: #9b2c55;
-        --accent-strong: #7f2145;
+        --accent-dark: #76203f;
       }
 
       * {
@@ -32,89 +32,167 @@
       }
 
       main {
-        width: min(960px, calc(100% - 32px));
+        width: min(1120px, calc(100% - 32px));
         margin: 0 auto;
-        padding: 48px 0;
+        padding: 40px 0;
       }
 
-      .shell {
+      .hero {
         display: grid;
-        grid-template-columns: minmax(0, 1fr) minmax(280px, 420px);
+        grid-template-columns: minmax(0, 0.95fr) minmax(320px, 1.05fr);
         gap: 32px;
         align-items: center;
-        padding: 32px;
+        margin-bottom: 28px;
+      }
+
+      .eyebrow {
+        margin: 0 0 14px;
+        font-size: 0.78rem;
+        font-weight: 800;
+        letter-spacing: 0.08em;
+        text-transform: uppercase;
+        color: var(--accent);
+      }
+
+      h1 {
+        margin: 0 0 18px;
+        font-size: clamp(2.2rem, 7vw, 5.2rem);
+        line-height: 0.96;
+        letter-spacing: 0;
+      }
+
+      p {
+        margin: 0 0 20px;
+        color: var(--muted);
+        font-size: 1.04rem;
+        line-height: 1.7;
+      }
+
+      .actions {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 10px;
+      }
+
+      .button {
+        display: inline-flex;
+        align-items: center;
+        min-height: 44px;
+        padding: 0 16px;
+        border: 1px solid var(--accent);
+        border-radius: 6px;
+        color: #ffffff;
+        background: var(--accent);
+        font-weight: 800;
+        text-decoration: none;
+      }
+
+      .button.secondary {
+        color: var(--accent-dark);
+        background: #ffffff;
+      }
+
+      .button:hover {
+        background: var(--accent-dark);
+        color: #ffffff;
+      }
+
+      .preview-grid {
+        display: grid;
+        grid-template-columns: 1fr;
+        gap: 12px;
+      }
+
+      .preview-grid img {
+        width: 100%;
+        display: block;
+        border: 1px solid var(--line);
+        border-radius: 8px;
+        background: #ffffff;
+      }
+
+      .resources {
+        display: grid;
+        grid-template-columns: repeat(4, minmax(0, 1fr));
+        gap: 14px;
+        margin-top: 28px;
+      }
+
+      .resource {
+        min-height: 150px;
+        padding: 18px;
         border: 1px solid var(--line);
         border-radius: 8px;
         background: var(--paper);
       }
 
-      .brand {
-        margin-bottom: 28px;
-        font-weight: 700;
+      .resource h2 {
+        margin: 0 0 8px;
+        font-size: 1rem;
       }
 
-      h1 {
-        margin: 0 0 16px;
-        font-size: clamp(2rem, 7vw, 4.5rem);
-        line-height: 0.95;
-        letter-spacing: 0;
+      .resource p {
+        margin-bottom: 14px;
+        font-size: 0.94rem;
       }
 
-      p {
-        max-width: 620px;
-        margin: 0 0 24px;
-        color: var(--muted);
-        font-size: 1.05rem;
-        line-height: 1.7;
-      }
-
-      a.product-link {
-        display: inline-flex;
-        align-items: center;
-        min-height: 44px;
-        padding: 0 18px;
-        border: 1px solid var(--accent);
-        border-radius: 6px;
-        color: #ffffff;
-        background: var(--accent);
-        font-weight: 700;
+      .resource a {
+        color: var(--accent-dark);
+        font-weight: 800;
         text-decoration: none;
       }
 
-      a.product-link:hover {
-        background: var(--accent-strong);
-      }
-
-      .preview {
-        width: 100%;
-        aspect-ratio: 16 / 10;
-        object-fit: cover;
-        border-radius: 8px;
-        border: 1px solid var(--line);
-      }
-
-      @media (max-width: 760px) {
-        main {
-          padding: 24px 0;
+      @media (max-width: 900px) {
+        .hero,
+        .resources {
+          grid-template-columns: 1fr;
         }
 
-        .shell {
-          grid-template-columns: 1fr;
-          padding: 20px;
+        main {
+          padding: 24px 0;
         }
       }
     </style>
   </head>
   <body>
     <main>
-      <section class="shell" aria-label="AIClothSwap product showcase">
+      <section class="hero" aria-label="AI clothes swap prompt cookbook">
         <div>
-          <div class="brand">AIClothSwap</div>
-          <h1>AI outfit previews without reshoots</h1>
-          <p>AIClothSwap helps creators, sellers, stylists, and fashion teams preview outfit changes from a person photo and garment references.</p>
-          <a class="product-link" href="https://aiclothswap.com/">AI clothes changer</a>
+          <p class="eyebrow">AIClothSwap public resource</p>
+          <h1>AI clothes swap prompts with before-and-after examples</h1>
+          <p>Copy prompt patterns, study synthetic KIE GPT Image 2 examples, and use a simple rubric to compare virtual try-on results without guessing what went wrong.</p>
+          <div class="actions">
+            <a class="button" href="https://aiclothswap.com/">Try AI clothes changer</a>
+            <a class="button secondary" href="https://github.com/seantins9/aiclothswap-showcase">View on GitHub</a>
+          </div>
         </div>
-        <img class="preview" src="https://aiclothswap.com/preview.jpg" alt="AIClothSwap product preview">
+        <div class="preview-grid">
+          <img src="assets/kie/ai-clothes-swap-office-blazer-before-after.png" alt="AI clothes swap office outfit before and after">
+          <img src="assets/kie/ai-clothes-swap-wedding-guest-before-after.png" alt="AI clothes swap wedding guest outfit before and after">
+        </div>
+      </section>
+
+      <section class="resources" aria-label="Resource links">
+        <article class="resource">
+          <h2>50 Prompts</h2>
+          <p>Copy-ready prompts for swaps, full outfits, ecommerce previews, color changes, and repair passes.</p>
+          <a href="https://github.com/seantins9/aiclothswap-showcase/blob/main/PROMPTS.md">Open prompts</a>
+        </article>
+        <article class="resource">
+          <h2>Showcase</h2>
+          <p>Synthetic before-and-after examples with exact KIE prompts and task IDs.</p>
+          <a href="https://github.com/seantins9/aiclothswap-showcase/blob/main/SHOWCASE.md">Open showcase</a>
+        </article>
+        <article class="resource">
+          <h2>Failure Fixes</h2>
+          <p>Repair prompts for face drift, changed backgrounds, painted clothes, hands, and garment accuracy.</p>
+          <a href="https://github.com/seantins9/aiclothswap-showcase/blob/main/FAILURE-FIXES.md">Open fixes</a>
+        </article>
+        <article class="resource">
+          <h2>Benchmark</h2>
+          <p>A lightweight scoring rubric for comparing AI clothes changer outputs.</p>
+          <a href="https://github.com/seantins9/aiclothswap-showcase/blob/main/BENCHMARK.md">Open rubric</a>
+        </article>
       </section>
     </main>
   </body>
